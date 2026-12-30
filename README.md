@@ -16,8 +16,9 @@ An end-to-end deep learning project classifying 24 static Indian Sign Language (
 - Scikit-Learn (Classification Report, Confusion Matrix)
 - Matplotlib
 
-## Data set
-https://d3ilbtxij3aepc.cloudfront.net/projects/AI-Capstone-Projects/PRAICP-1000-IndiSignLang.zip
+## Dataset
+- Download link:(https://d3ilbtxij3aepc.cloudfront.net/projects/AI-Capstone-Projects/PRAICP-1000-IndiSignLang.zip)
+- Contains static Indian Sign Language (ISL) images across 24 alphabet classes (`A–Y`, excluding dynamic letters `J` and `Z`).
 
 ## Key Observations
 - **Transfer Learning** significantly outperformed the custom CNN while using far fewer trainable parameters.
