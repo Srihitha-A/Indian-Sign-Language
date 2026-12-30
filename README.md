@@ -16,6 +16,9 @@ An end-to-end deep learning project classifying 24 static Indian Sign Language (
 - Scikit-Learn (Classification Report, Confusion Matrix)
 - Matplotlib
 
+## Data set
+https://d3ilbtxij3aepc.cloudfront.net/projects/AI-Capstone-Projects/PRAICP-1000-IndiSignLang.zip
+
 ## Key Observations
 - **Transfer Learning** significantly outperformed the custom CNN while using far fewer trainable parameters.
 - Data augmentation excluded `horizontal_flip` to preserve the semantic meaning of asymmetric ISL hand signs.
